@@ -1,6 +1,6 @@
 #### Future ideas
 + Additional tests
-  + Something Laura said about making sure each row was 'unique' (presumably observational unit and filter combinations?)
+  + Making sure each row is 'unique' (observational unit and filter combinations)
   + Count the number of spaces and commas in a file for those checks and print the number to aid searching
   + Anything on school level data that isn't already covered
 + Adding a seperate section for "style testing"
